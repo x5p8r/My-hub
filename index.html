@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ادوات سلمان امين</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-container">
+        <div>
+            <h1 class="logo-title">سلمان امين</h1>
+            <p class="sub-title">جميع أدواتك ومشاريعك في مكان واحد سريع ومنظم.</p>
+        </div>
+
+        <div class="search-wrapper">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="ابحث عن أداة..."
+                class="search-input"
+            />
+        </div>
+    </header>
+
+    <main class="main-container">
+        <div id="toolsGrid" class="tools-grid">
+            
+            <a href="https://starter-killer.vercel.app" target="_blank" class="tool-card card-cyan">
+                <div class="card-content">
+                    <h3 class="tool-name">Starter Killer</h3>
+                    <p class="tool-desc">مولد قوالب المشاريع الجاهزة وتجهيز الـ Boilerplates السريعة.</p>
+                </div>
+                <div class="glow-line"></div>
+            </a>
+
+
+
+
+
+            <a href="https://s7-hub.vercel.app" target="_blank" class="tool-card card-emerald">
+                <div class="card-content">
+                    <h3 class="tool-name">S7 Hub Tools</h3>
+                    <p class="tool-desc">الأدوات المصغرة والمساعدة الخاصة بالمطورين والمبرمجين.</p>
+                </div>
+                <div class="glow-line"></div>
+            </a>
+
+        </div>
+
+        <div id="noResults" class="no-results hidden">
+            <p>ما في أي أداة تطابق بحثك الحين 🧐</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
